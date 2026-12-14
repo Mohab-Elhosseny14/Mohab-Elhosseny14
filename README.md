@@ -34,6 +34,7 @@
 
 | Project | What I Tested | Test Cases | Bugs |
 |:--|:--|:--:|:--:|
+| [Rabbit Grocery App](https://github.com/Mohab-Elhosseny14/grocery-app-manual-qa) | Android grocery app: browsing, search, cart operations, MBV/MBQ business rules | 106 | — |
 | [**Rahal Tour**](https://github.com/Mohab-Elhosseny14/Rahal-Tour-QA-Project) | Travel booking app: authentication and home screen, using Jira and Zephyr | 100+ | 9 |
 | [**Guru99 Bank**](https://github.com/Mohab-Elhosseny14/Guru99-Bank-Manual-Testing) | Banking app: test plan, test cases, bug reports (V1/V2), summary report | 110 | 34 |
 | [**Toolshop**](https://github.com/Mohab-Elhosseny14/Toolshop-QA-Testing-Project) | E-commerce checkout flow | 59 | 21 |
